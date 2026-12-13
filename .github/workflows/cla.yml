@@ -16,5 +16,5 @@ permissions:
 
 jobs:
   check_cla:
-    uses: forem/forem/.github/workflows/cla.yml@main
+    uses: forem/forem/.github/workflows/cla.yml@678ce8a2907559e85ce6bfe528a87b9bcd72a087 # main
     secrets: inherit
